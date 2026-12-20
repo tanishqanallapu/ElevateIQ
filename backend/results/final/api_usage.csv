@@ -1,0 +1,5 @@
+mode,api_calls,scheduling_actions,ai_interventions,api_utilization_percent
+FIXED,0,76,0,0.0
+ADAPTIVE,0,80,0,0.0
+RULE_BASED,0,80,0,0.0
+AI,1,80,0,1.25

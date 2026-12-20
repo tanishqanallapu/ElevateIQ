@@ -1,0 +1,4 @@
+mode,average_waiting_time,maximum_waiting_time,average_ride_time,average_journey_time,travel_distance,direction_changes,total_time,completion_rate,execution_time
+FIXED,13.8863,28.3627,13.3148,27.201,16.5393,3.2633,132.0887,100.0,0.0015
+ADAPTIVE,13.7066,28.1553,13.3051,27.0117,16.4413,3.3653,131.8807,100.0,0.0714
+RULE_BASED,13.7088,28.1533,13.3044,27.0132,16.444,3.3653,131.8853,100.0,0.0717

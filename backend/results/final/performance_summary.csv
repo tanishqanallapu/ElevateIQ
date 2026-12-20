@@ -1,0 +1,5 @@
+mode,average_waiting_time,maximum_waiting_time,average_ride_time,average_journey_time,travel_distance,direction_changes,total_time,completion_rate,threshold_violations,execution_time,api_calls,api_utilization,dynamic_interruptions
+FIXED,19.38,35.42,18.57,37.95,8.42,1.0,55.67,100.0,0.25,0.0,0.0,0.0,0.08
+ADAPTIVE,20.33,33.58,18.15,38.48,8.92,1.17,57.58,100.0,0.25,0.05,0.0,0.0,0.33
+RULE_BASED,20.33,33.58,18.15,38.48,8.92,1.17,57.58,100.0,0.25,0.05,0.0,0.0,0.33
+AI,20.33,33.58,18.15,38.48,8.92,1.17,57.58,100.0,0.25,0.42,0.08,1.19,0.33

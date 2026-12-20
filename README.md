@@ -8,6 +8,14 @@ ElevateIQ is an intelligent elevator scheduling system designed for a G+5 buildi
 
 The main objective is to reduce passenger waiting time and unnecessary elevator movement while maintaining fairness. The system combines rule-based scheduling, Beam Search optimization, a weighted cost function and conditional AI assistance.
 
+### Live Demo
+
+https://elevateiq-cqrm.onrender.com/
+
+The application is deployed on Render and can be accessed directly through the above link.
+
+Note: The initial load may take some time due to free-tier hosting. The hosted version currently uses rule-based fallback without an active OpenAI API key.
+
 ## 2. Project Structure
 
 - `backend/` – Scheduling algorithms, route optimization, simulation, AI workflow, APIs and tests.
@@ -107,7 +115,7 @@ Keep both terminals running while using the application.
 - Planned and travelled route visualization.
 - Scheduling decision explanations.
 - Conditional AI assistance with rule-based fallback.
-- 11 predefined benchmark scenarios.
+- - 11 selectable scenarios on the dashboard and 12 backend benchmark scenarios.
 - Passenger journeys and activity log.
 - Performance metrics and mode comparison.
 - Integrated Quick Guide with illustrated instructions.
@@ -172,8 +180,9 @@ Do not commit or publicly share the actual API key.
 
 The backend includes 12 benchmark scenarios covering simultaneous requests, mixed directions, dynamic arrivals, heavy traffic, long waiting times and other edge cases.
 
-The system was evaluated using benchmark scenarios, Pytest and Hypothesis-based testing. Performance comparisons were conducted across all four scheduling modes.
+The system was evaluated using 12 benchmark scenarios across all four scheduling modes, completing 48 benchmark runs successfully.
 
+Automated testing was performed using Pytest and Hypothesis, with all 14 tests passing. Bulk performance testing was also conducted using 4,500 simulations across the three non-AI scheduling modes.
 Detailed benchmark results and comparison graphs are provided separately.
 
 To run the server tests, activate the backend virtual environment and execute the following command from the `backend` folder:

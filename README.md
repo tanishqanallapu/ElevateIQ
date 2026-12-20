@@ -14,7 +14,9 @@ https://elevateiq-cqrm.onrender.com/
 
 The application is deployed on Render and can be accessed directly through the above link.
 
-Note: The initial load may take some time due to free-tier hosting. The hosted version currently uses rule-based fallback without an active OpenAI API key.
+Note: The application is deployed on Render and may take a little longer to load initially due to server inactivity.
+
+The live demo uses a shared elevator simulation with real-time synchronization across connected devices. For independent testing, the application can be run locally.
 
 ## 2. Project Structure
 

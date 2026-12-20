@@ -214,3 +214,7 @@ These metrics are used to evaluate and compare the four scheduling modes.
 ## 12. Note
 
 ElevateIQ is developed as a simulation to demonstrate intelligent elevator scheduling and optimization. It is not intended to directly control a physical elevator.
+
+The API key provided for demonstration purposes may expire after six days. If the key expires or the API becomes unavailable, the system automatically falls back to rule-based optimization to ensure continued functionality.
+
+A new API key can be configured in the backend `.env` file for local execution or through the environment variables of the hosted application.
